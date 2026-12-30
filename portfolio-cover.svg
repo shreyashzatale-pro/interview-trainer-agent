@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Interview Trainer Agent — AI &amp; INTERVIEW PREPARATION">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101f34"/><stop offset="1" stop-color="#080f1b"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#304558" opacity=".19"/></pattern></defs>
+<rect width="1000" height="240" rx="16" fill="url(#bg)"/><rect x="610" width="390" height="240" rx="16" fill="url(#grid)"/>
+<path d="M40 42h36" stroke="#6ad9d0" stroke-width="4" stroke-linecap="round"/>
+<text x="40" y="74" fill="#6ad9d0" font-family="system-ui,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">AI &amp; INTERVIEW PREPARATION</text>
+<text x="38" y="132" fill="#f5f8fc" font-family="system-ui,Arial,sans-serif" font-size="45" font-weight="700">Interview Trainer Agent</text>
+<text x="40" y="169" fill="#b4c6d6" font-family="system-ui,Arial,sans-serif" font-size="20">Python · FastAPI · RAG</text>
+<text x="40" y="211" fill="#8ca1b6" font-family="system-ui,Arial,sans-serif" font-size="13" letter-spacing="1.8">SHREYASH ZATALE</text>
+<rect x="805" y="38" width="154" height="164" rx="18" fill="#11243a" stroke="#304d63"/>
+<g transform="translate(816 67) scale(.96)" stroke="#6ad9d0" color="#6ad9d0" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x='15' y='4' width='104' height='72' rx='12'/><path d='M34 27h66M34 46h42M48 77l-15 16v-16'/><path d='M89 68l9 9 18-20'/></g>
+</svg>
