@@ -9,12 +9,3 @@ dist/
 build/
 .DS_Store
 .venv/
-.env
-__pycache__/
-*.pyc
-data/chroma_db/
-.venv/
-.env
-__pycache__/
-*.pyc
-data/chroma_db/
