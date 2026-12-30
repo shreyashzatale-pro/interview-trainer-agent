@@ -1,5 +1,9 @@
 # 🎯 Interview Trainer Agent
 
+![Interview Trainer Agent — project cover](portfolio-cover.svg)
+
+[Developer portfolio](https://github.com/shreyashzatale-pro) · [All projects](https://github.com/shreyashzatale-pro?tab=repositories)
+
 > **Problem Statement #22** — A RAG-powered AI interview preparation assistant built on **IBM Granite** via **watsonx.ai**. Generates tailored interview questions, evaluates candidate answers, and builds personalised preparation strategies.
 
 ---
