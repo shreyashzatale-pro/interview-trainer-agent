@@ -66,7 +66,7 @@
 ### 2. Clone and install
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/shreyashzatale-pro/interview-trainer-agent.git
 cd interview-trainer-agent
 pip install -r requirements.txt
 ```
